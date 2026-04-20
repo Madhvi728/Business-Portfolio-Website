@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 791 483">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Sky-10);
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-3 {
+        font-family: PalatinoLinotype-Bold, 'Palatino Linotype';
+        font-size: 100.68px;
+        font-weight: 700;
+      }
+
+      .cls-3, .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: url(#Sky-3);
+      }
+
+      .cls-6 {
+        fill: url(#Sky-2);
+      }
+
+      .cls-7 {
+        fill: url(#Sky-4);
+      }
+
+      .cls-8 {
+        fill: url(#Sky-9);
+      }
+
+      .cls-9 {
+        fill: url(#Sky-7);
+      }
+
+      .cls-4 {
+        font-family: PalatinoLinotype-Roman, 'Palatino Linotype';
+        font-size: 54.24px;
+      }
+
+      .cls-10 {
+        fill: url(#Sky-12);
+      }
+
+      .cls-11 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-12 {
+        letter-spacing: 0em;
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-14 {
+        fill: url(#Sky-13);
+      }
+
+      .cls-15 {
+        stroke: url(#Sky-11);
+      }
+
+      .cls-15, .cls-16, .cls-17 {
+        fill: none;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-16 {
+        stroke: url(#Sky-8);
+      }
+
+      .cls-18 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-17 {
+        stroke: url(#Sky-5);
+      }
+
+      .cls-19 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-20 {
+        fill: url(#Sky-6);
+      }
+
+      .cls-21 {
+        fill: url(#Sky);
+      }
+
+      .cls-22 {
+        fill: url(#linear-gradient-4);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="105" y1="154.54" x2="127" y2="154.54" gradientTransform="translate(27.66 -30.39) scale(1 1.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3fdcff"/>
+      <stop offset=".08" stop-color="#35d4fb"/>
+      <stop offset=".22" stop-color="#1cc0f2"/>
+      <stop offset=".34" stop-color="#00abe9"/>
+      <stop offset=".46" stop-color="#0a95f3"/>
+      <stop offset=".57" stop-color="#157fff"/>
+      <stop offset=".87" stop-color="#006cbf"/>
+      <stop offset=".99" stop-color="#005b97"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="886.33" y1="62.01" x2="965.68" y2="-17.34" gradientTransform="translate(1426.47 245.17) rotate(-180) scale(1.24 -1.08)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6adbff"/>
+      <stop offset=".04" stop-color="#60d6fd"/>
+      <stop offset=".1" stop-color="#47cbf7"/>
+      <stop offset=".17" stop-color="#1eb8ef"/>
+      <stop offset=".22" stop-color="#00abe9"/>
+      <stop offset=".87" stop-color="#005c94"/>
+      <stop offset=".99" stop-color="#005b97"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="188.95" y1="282.93" x2="255.95" y2="215.93" gradientTransform="translate(249.03 -132.17) rotate(42.59)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cce0f4"/>
+      <stop offset="0" stop-color="#c2def4"/>
+      <stop offset="0" stop-color="#a9d9f6"/>
+      <stop offset="0" stop-color="#7fd1f9"/>
+      <stop offset="0" stop-color="#46c7fe"/>
+      <stop offset="0" stop-color="#40c6ff"/>
+      <stop offset=".87" stop-color="#0075be"/>
+      <stop offset=".99" stop-color="#005b97"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="276.46" y1="149.51" x2="337.25" y2="127.28" gradientTransform="translate(-124.36 175.03) scale(1 .46)" xlink:href="#linear-gradient-3"/>
+    <linearGradient id="linear-gradient-5" x1="-22.74" y1="225.37" x2="38.04" y2="203.13" gradientTransform="translate(239.1 -23.83) scale(1 .85)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3fbcff"/>
+      <stop offset=".14" stop-color="#35b2f8"/>
+      <stop offset=".36" stop-color="#1c99e7"/>
+      <stop offset=".57" stop-color="#007ed4"/>
+      <stop offset=".87" stop-color="#0075be"/>
+      <stop offset=".99" stop-color="#005b97"/>
+    </linearGradient>
+    <linearGradient id="Sky" x1="90.47" y1="166.22" x2="113.53" y2="157.78" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cce0f4"/>
+      <stop offset=".06" stop-color="#c2dcf2"/>
+      <stop offset=".17" stop-color="#a9d2ee"/>
+      <stop offset=".31" stop-color="#7fc2e7"/>
+      <stop offset=".46" stop-color="#46abdd"/>
+      <stop offset=".57" stop-color="#1e9cd7"/>
+      <stop offset=".87" stop-color="#0075be"/>
+      <stop offset=".99" stop-color="#005b97"/>
+    </linearGradient>
+    <linearGradient id="Sky-2" data-name="Sky" x1="66.67" y1="144.78" x2="87.33" y2="137.22" xlink:href="#Sky"/>
+    <linearGradient id="Sky-3" data-name="Sky" x1="114.47" y1="190.22" x2="137.53" y2="181.78" xlink:href="#Sky"/>
+    <linearGradient id="Sky-4" data-name="Sky" x1="534.86" y1="272.27" x2="560.74" y2="262.8" gradientTransform="translate(-346.29 546) scale(.9 -1.27)" xlink:href="#Sky"/>
+    <linearGradient id="Sky-5" data-name="Sky" x1="75.5" y1="241.5" x2="78.5" y2="241.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-6" data-name="Sky" x1="65" y1="177.5" x2="88" y2="177.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-7" data-name="Sky" x1="65" y1="299.5" x2="88" y2="299.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-8" data-name="Sky" x1="100" y1="237.75" x2="103" y2="237.75" xlink:href="#Sky"/>
+    <linearGradient id="Sky-9" data-name="Sky" x1="90" y1="203.5" x2="113" y2="203.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-10" data-name="Sky" x1="90" y1="282.5" x2="113" y2="282.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-11" data-name="Sky" x1="124" y1="290" x2="127" y2="290" xlink:href="#Sky"/>
+    <linearGradient id="Sky-12" data-name="Sky" x1="114" y1="222.5" x2="137" y2="222.5" xlink:href="#Sky"/>
+    <linearGradient id="Sky-13" data-name="Sky" x1="114" y1="355.5" x2="137" y2="355.5" xlink:href="#Sky"/>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <rect width="791" height="483" rx="12" ry="12"/>
+      <rect class="cls-19" x="132.66" y="74.59" width="22" height="167.14" transform="translate(-69.76 147.9) rotate(-45)"/>
+      <polygon class="cls-2" points="263.79 354 289 348.63 289 176.44 263.78 205.13 263.79 354"/>
+      <g>
+        <polygon class="cls-18" points="199.25 265.46 199.42 235.72 288.75 138.54 288.58 168.28 199.25 265.46"/>
+        <rect class="cls-22" x="170.85" y="208.87" width="20.92" height="60.82" transform="translate(-117.55 210.82) rotate(-47.41)"/>
+      </g>
+      <rect class="cls-13" x="236.27" y="102.28" width="20.91" height="111.06" transform="translate(171.88 -125.34) rotate(42.59)"/>
+      <rect class="cls-21" x="90" y="150" width="24" height="24" rx="11" ry="11"/>
+      <rect class="cls-6" x="66" y="130" width="22" height="22" rx="11" ry="11"/>
+      <rect class="cls-5" x="114" y="174" width="24" height="24" rx="11" ry="11"/>
+      <rect class="cls-7" x="136" y="193" width="25" height="25" rx="11" ry="11" transform="translate(297 411) rotate(-180)"/>
+      <g>
+        <line class="cls-17" x1="77" y1="174" x2="77" y2="309"/>
+        <circle class="cls-20" cx="76.5" cy="177.5" r="11.5"/>
+        <circle class="cls-9" cx="76.5" cy="299.5" r="11.5"/>
+      </g>
+      <g>
+        <line class="cls-16" x1="101.5" y1="204" x2="101.5" y2="271.5"/>
+        <circle class="cls-8" cx="101.5" cy="203.5" r="11.5"/>
+        <circle class="cls-1" cx="101.5" cy="282.5" r="11.5"/>
+      </g>
+      <g>
+        <line class="cls-15" x1="125.5" y1="222.5" x2="125.5" y2="357.5"/>
+        <circle class="cls-10" cx="125.5" cy="222.5" r="11.5"/>
+        <circle class="cls-14" cx="125.5" cy="355.5" r="11.5"/>
+      </g>
+      <text class="cls-3" transform="translate(318.42 225.87) scale(.94 1)"><tspan x="0" y="0">M</tspan><tspan class="cls-11" x="100.68" y="0">T</tspan><tspan class="cls-12" x="160.7" y="0">echno</tspan></text>
+      <text class="cls-4" transform="translate(360.22 283.19) scale(.93 1)"><tspan x="0" y="0">SOLUTIONS</tspan></text>
+    </g>
+  </g>
+</svg>
